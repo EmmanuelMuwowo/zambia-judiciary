@@ -1,0 +1,28 @@
+/* Alert Styles */
+.alert {
+    padding: 1rem;
+    border-radius: var(--radius);
+    margin-bottom: 1rem;
+    border-left: 4px solid;
+}
+
+.alert-error {
+    background: rgba(244, 67, 54, 0.1);
+    color: var(--error);
+    border-left-color: var(--error);
+}
+
+.alert-success {
+    background: rgba(76, 175, 80, 0.1);
+    color: var(--success);
+    border-left-color: var(--success);
+}
+
+/* Form validation */
+.form-control:invalid {
+    border-color: var(--error);
+}
+
+.form-control:valid {
+    border-color: var(--success);
+}
