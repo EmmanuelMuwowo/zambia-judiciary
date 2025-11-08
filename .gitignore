@@ -1,0 +1,50 @@
+# =========================
+# PHP / XAMPP / MySQL Ignore Rules
+# =========================
+
+# Environment and configuration
+includes/config.php
+.env
+*.env
+
+# Database files
+*.sql
+*.sqlite
+*.db
+*.bak
+
+# Sensitive credentials
+EmailService.php
+SMTP_CONFIG.php
+
+# Composer dependencies
+/vendor/
+/composer.lock
+
+# Node modules (if any)
+node_modules/
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# System and cache files
+.DS_Store
+Thumbs.db
+*.log
+*.cache
+*.tmp
+*.bak
+*.swp
+
+# OS generated files
+ehthumbs.db
+Icon?
+desktop.ini
+
+# Misc
+/public/uploads/
+public/uploads/*
+/public/assets/tmp/
